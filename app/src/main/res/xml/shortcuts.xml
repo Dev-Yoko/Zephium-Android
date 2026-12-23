@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_tab"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_input_add"
+        android:shortcutShortLabel="@string/shortcut_new_tab">
+        <intent
+            android:action="app.zephium.browser.ACTION_NEW_TAB"
+            android:targetPackage="app.zephium.browser"
+            android:targetClass="app.zephium.browser.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="private_tab"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:shortcutShortLabel="@string/shortcut_new_private_tab">
+        <intent
+            android:action="app.zephium.browser.ACTION_NEW_PRIVATE_TAB"
+            android:targetPackage="app.zephium.browser"
+            android:targetClass="app.zephium.browser.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ask_zephium"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_search"
+        android:shortcutShortLabel="@string/shortcut_ask">
+        <intent
+            android:action="app.zephium.browser.ACTION_ASK_ZEPHIUM"
+            android:targetPackage="app.zephium.browser"
+            android:targetClass="app.zephium.browser.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="tasks"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:shortcutShortLabel="@string/shortcut_tasks">
+        <intent
+            android:action="app.zephium.browser.ACTION_TASKS"
+            android:targetPackage="app.zephium.browser"
+            android:targetClass="app.zephium.browser.MainActivity" />
+    </shortcut>
+</shortcuts>

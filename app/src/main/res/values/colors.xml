@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zephium_canvas_dark">#1A1A1D</color>
+    <color name="zephium_canvas_light">#F1F1F3</color>
+    <color name="zephium_text_dark">#F4F4F6</color>
+    <color name="zephium_text_light">#1C1C1F</color>
+</resources>
